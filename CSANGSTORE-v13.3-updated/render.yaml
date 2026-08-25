@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: csangstore
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: DATA_DIR
+        value: /tmp/csangstore-data
+      - key: ORDER_CREDENTIAL_KEY
+        sync: false
+      - key: ORIGIN_GATE_SECRET
+        sync: false
+      - key: ORIGIN_GATE_HEADER
+        value: x-origin-gate
+      - key: NODE_ENV
+        value: production
+      - key: TRUST_PROXY
+        value: "1"

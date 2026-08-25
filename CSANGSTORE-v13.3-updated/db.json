@@ -1,0 +1,1532 @@
+{
+  "settings": {
+    "brand": "CSANGSTORE",
+    "supportTelegram": "@csangmedia",
+    "supportZalo": "0987030092",
+    "theme": "blue",
+    "maintenance": false,
+    "announcement": "CSANGSTORE • Chọn dịch vụ → nhập link/ghi chú → kiểm tra đơn → Admin tiếp nhận.",
+    "topupNote": "Nhập số tiền cần nạp. Hệ thống tự tạo nội dung chuyển khoản và QR đúng số tiền để bạn quét. Sau khi chuyển khoản, bấm Gửi yêu cầu nạp để Admin đối soát. Lịch sử nạp tiền được lưu trong DB_FILE trên server.",
+    "qrBankId": "970436",
+    "qrAccountNo": "1066239879",
+    "qrAccountName": "PHAM KHANH HUNG",
+    "cardFeeRate": 16.5,
+    "securityNote": "Cloudflare + server-side rate limiting + CSP + secure headers. Không thể cam kết chống DDoS 100%; cần bật Cloudflare proxy/WAF/rate limiting ở edge."
+  },
+  "admins": [
+    {
+      "username": "csang",
+      "password": {
+        "salt": "b0f3b371117e80999d5139d25aa0b7dd",
+        "hash": "bd54214d60dcfa8171a1bce7999343de023427e1401f6bb1b260a7f169ce60a5fac5191d706226da26c66c14eb7aa55b06bc8270c175aa0ba43c77ef8521987d"
+      },
+      "role": "admin"
+    }
+  ],
+  "users": [
+    {
+      "username": "testbuyer",
+      "phone": "",
+      "email": "",
+      "balance": 75000,
+      "password": {
+        "salt": "c18bd60ae010d9bce7bdfbda8c9a861a",
+        "hash": "01b98e786fd494c6cc93f97f20ef6e5fd9df430463e0e54d3414b5253f1e7eabff03bc1a9031ba836e6d6cb84433017d7d9807216091cebebc8d88d6e31cd496"
+      },
+      "createdAt": "2026-08-19T07:57:33.965Z"
+    },
+    {
+      "username": "testfix",
+      "phone": "",
+      "email": "a@b.com",
+      "balance": 0,
+      "password": {
+        "salt": "b53e6d5e895b2dfa90c51a2c6b1ada21",
+        "hash": "8aeacab1d69d9b54d870085c0c4555deb5fa390e27f09f66cb2f84fe8192cef09a9049396212360ecc86d9a6653ef1273da093089f31336e8cf2410844c037c3"
+      },
+      "createdAt": "2026-08-19T14:28:39.607Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "92d30df3-e3dc-4a70-84ed-8d800ac3e8bb",
+      "username": "testbuyer",
+      "serviceId": "ff-panel",
+      "serviceName": "Panel FF PC",
+      "price": "25.000đ",
+      "unitPrice": 25000,
+      "total": 25000,
+      "note": "",
+      "contact": "",
+      "package": "KEY 1 NGÀY",
+      "quantity": 1,
+      "status": "paid_balance",
+      "createdAt": "2026-08-19T07:57:34.683Z"
+    }
+  ],
+  "services": [
+    {
+      "id": "tt-report",
+      "category": "TikTok",
+      "name": "TikTok Dame / Report",
+      "price": "600.000đ+",
+      "description": "Dịch vụ report/dame Facebook theo quy mô tài khoản: dưới 10k follow 600.000đ; trên 10k follow vui lòng liên hệ Admin để báo giá.",
+      "status": "active",
+      "tags": [
+        "TikTok",
+        "Report"
+      ],
+      "image": "/assets/logo-tiktok.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "Dưới 10k follow",
+          "price": 600000,
+          "note": "600.000đ"
+        }
+      ],
+      "details": "Dịch vụ report/dame Facebook theo quy mô tài khoản: dưới 10k follow 600.000đ; trên 10k follow vui lòng liên hệ Admin để báo giá. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "tt-ban-msg",
+      "category": "TikTok",
+      "name": "Mở khóa band tin nhắn",
+      "price": "100.000đ",
+      "description": "Tiếp nhận yêu cầu hỗ trợ tài khoản; thông tin cần thiết gửi qua Zalo.",
+      "status": "active",
+      "tags": [
+        "TikTok",
+        "Hỗ trợ"
+      ],
+      "image": "/assets/logo-tiktok.svg",
+      "stock": 99,
+      "sold": 0,
+      "details": "Tiếp nhận yêu cầu hỗ trợ tài khoản; thông tin cần thiết gửi qua Zalo. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "tt-ban-live",
+      "category": "TikTok",
+      "name": "Mở khóa band live",
+      "price": "100.000đ",
+      "description": "Tiếp nhận yêu cầu hỗ trợ liên quan livestream.",
+      "status": "active",
+      "tags": [
+        "TikTok",
+        "Hỗ trợ"
+      ],
+      "image": "/assets/logo-tiktok.svg",
+      "stock": 99,
+      "sold": 0,
+      "details": "Tiếp nhận yêu cầu hỗ trợ liên quan livestream. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "tt-disabled",
+      "category": "TikTok",
+      "name": "Hỗ trợ tài khoản vô hiệu hóa",
+      "price": "300.000đ – 2.000.000đ",
+      "description": "Đánh giá tình trạng tài khoản và hướng dẫn gửi yêu cầu hỗ trợ chính thức.",
+      "status": "active",
+      "tags": [
+        "TikTok",
+        "Tài khoản"
+      ],
+      "image": "/assets/logo-tiktok.svg",
+      "stock": 99,
+      "sold": 0,
+      "details": "Đánh giá tình trạng tài khoản và hướng dẫn gửi yêu cầu hỗ trợ chính thức. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "tt-age",
+      "category": "TikTok",
+      "name": "Hỗ trợ giới hạn độ tuổi",
+      "price": "50.000đ – 200.000đ",
+      "description": "Hướng dẫn kiểm tra và gửi yêu cầu khôi phục theo quy trình của nền tảng.",
+      "status": "active",
+      "tags": [
+        "TikTok",
+        "Hỗ trợ"
+      ],
+      "image": "/assets/logo-tiktok.svg",
+      "stock": 99,
+      "sold": 0,
+      "details": "Hướng dẫn kiểm tra và gửi yêu cầu khôi phục theo quy trình của nền tảng. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "tt-like",
+      "category": "TikTok",
+      "name": "Buff Like TikTok",
+      "price": "20,8đ / 1",
+      "description": "Chọn server, nhập link bài viết, số lượng và ghi chú. Đơn được gửi về Admin để xử lý.",
+      "status": "active",
+      "tags": [
+        "TikTok",
+        "Like",
+        "Server"
+      ],
+      "image": "/assets/logo-tiktok.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "SV1 • Like Việt",
+          "price": 20.8,
+          "note": "Tốc độ 10-20k/ngày"
+        },
+        {
+          "name": "SV3 • Like Việt",
+          "price": 20,
+          "note": "Tốc độ 20k/ngày"
+        },
+        {
+          "name": "SV4 • Like Việt",
+          "price": 30,
+          "note": "Tốc độ 200/ngày"
+        },
+        {
+          "name": "SV5 • Like Việt",
+          "price": 25,
+          "note": "Tốc độ 10-20k/ngày"
+        },
+        {
+          "name": "SV2 • Like ngoại",
+          "price": 15.8,
+          "note": "Tốc độ 10k/ngày • tụt nhanh"
+        },
+        {
+          "name": "SV7 • Like ngoại",
+          "price": 15.9,
+          "note": "Tốc độ 10-20k/ngày"
+        },
+        {
+          "name": "SV8 • Like ngoại",
+          "price": 25.6,
+          "note": "Tốc độ 10-20k/ngày • KBH"
+        }
+      ],
+      "minQuantity": 100,
+      "details": "Chọn server, nhập link bài viết, số lượng và ghi chú. Đơn được gửi về Admin để xử lý. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "tt-follow",
+      "category": "TikTok",
+      "name": "Buff Follow TikTok",
+      "price": "20,8đ / 1",
+      "description": "Chọn server, nhập link/profile, số lượng và ghi chú. Đơn được gửi về Admin để xử lý.",
+      "status": "active",
+      "tags": [
+        "TikTok",
+        "Follow",
+        "Server"
+      ],
+      "image": "/assets/logo-tiktok.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "SV1 • Follow Việt",
+          "price": 20.8,
+          "note": "Tốc độ 10-20k/ngày"
+        },
+        {
+          "name": "SV3 • Follow Việt",
+          "price": 20,
+          "note": "Tốc độ 20k/ngày"
+        },
+        {
+          "name": "SV4 • Follow Việt",
+          "price": 30,
+          "note": "Tốc độ 200/ngày"
+        },
+        {
+          "name": "SV5 • Follow Việt",
+          "price": 25,
+          "note": "Tốc độ 10-20k/ngày"
+        },
+        {
+          "name": "SV2 • Follow ngoại",
+          "price": 15.8,
+          "note": "Tốc độ 10k/ngày"
+        },
+        {
+          "name": "SV7 • Follow ngoại",
+          "price": 15.9,
+          "note": "Tốc độ 10-20k/ngày"
+        },
+        {
+          "name": "SV8 • Follow ngoại",
+          "price": 25.6,
+          "note": "Tốc độ 10-20k/ngày"
+        }
+      ],
+      "minQuantity": 100,
+      "details": "Chọn server, nhập link/profile, số lượng và ghi chú. Đơn được gửi về Admin để xử lý. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "ig-unlock",
+      "category": "Instagram",
+      "name": "Mở khóa tài khoản Instagram",
+      "price": "300.000đ",
+      "description": "Hỗ trợ tiếp nhận và hướng dẫn khôi phục tài khoản theo quy trình của nền tảng.",
+      "status": "active",
+      "tags": [
+        "Instagram",
+        "Hỗ trợ"
+      ],
+      "image": "/assets/logo-instagram.svg",
+      "stock": 99,
+      "sold": 0,
+      "details": "Hỗ trợ tiếp nhận và hướng dẫn khôi phục tài khoản theo quy trình của nền tảng. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "ig-follow",
+      "category": "Instagram",
+      "name": "Buff Follow Instagram",
+      "price": "50đ / 1",
+      "description": "Giá tham chiếu: 50.000đ / 1k.",
+      "status": "active",
+      "tags": [
+        "Instagram",
+        "Follow"
+      ],
+      "image": "/assets/logo-instagram.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "Follow Instagram",
+          "price": 50,
+          "note": "50.000đ / 1k"
+        }
+      ],
+      "details": "Giá tham chiếu: 50.000đ / 1k. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "ig-like",
+      "category": "Instagram",
+      "name": "Buff Like Instagram",
+      "price": "28đ / 1",
+      "description": "Giá tham chiếu: 28.000đ / 1k.",
+      "status": "active",
+      "tags": [
+        "Instagram",
+        "Like"
+      ],
+      "image": "/assets/logo-instagram.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "Like Instagram",
+          "price": 28,
+          "note": "28.000đ / 1k"
+        }
+      ],
+      "details": "Giá tham chiếu: 28.000đ / 1k. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "fb-like",
+      "category": "Facebook",
+      "name": "Buff Like Facebook",
+      "price": "20,8đ / 1",
+      "description": "Giá theo server, tương tự bảng TikTok.",
+      "status": "active",
+      "tags": [
+        "Facebook",
+        "Like",
+        "Server"
+      ],
+      "image": "/assets/logo-facebook.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "SV1 • FB Like Việt",
+          "price": 20.8,
+          "note": "Tốc độ 10-20k/ngày"
+        },
+        {
+          "name": "SV3 • FB Like Việt",
+          "price": 20,
+          "note": "Tốc độ 20k/ngày"
+        },
+        {
+          "name": "SV4 • FB Like Việt",
+          "price": 30,
+          "note": "Tốc độ 200/ngày"
+        },
+        {
+          "name": "SV5 • FB Like Việt",
+          "price": 25,
+          "note": "Tốc độ 10-20k/ngày"
+        },
+        {
+          "name": "SV2 • FB Like ngoại",
+          "price": 15.8,
+          "note": "Tốc độ 10k/ngày • tụt nhanh"
+        },
+        {
+          "name": "SV7 • FB Like ngoại",
+          "price": 15.9,
+          "note": "Tốc độ 10-20k/ngày"
+        },
+        {
+          "name": "SV8 • FB Like ngoại",
+          "price": 25.6,
+          "note": "Tốc độ 10-20k/ngày • KBH"
+        }
+      ],
+      "minQuantity": 100,
+      "details": "Giá theo server, tương tự bảng TikTok. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "fb-follow",
+      "category": "Facebook",
+      "name": "Buff Follow Facebook",
+      "price": "20,8đ / 1",
+      "description": "Giá theo server, tương tự bảng TikTok.",
+      "status": "active",
+      "tags": [
+        "Facebook",
+        "Follow",
+        "Server"
+      ],
+      "image": "/assets/logo-facebook.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "SV1 • FB Follow Việt",
+          "price": 20.8,
+          "note": "Tốc độ 10-20k/ngày"
+        },
+        {
+          "name": "SV3 • FB Follow Việt",
+          "price": 20,
+          "note": "Tốc độ 20k/ngày"
+        },
+        {
+          "name": "SV4 • FB Follow Việt",
+          "price": 30,
+          "note": "Tốc độ 200/ngày"
+        },
+        {
+          "name": "SV5 • FB Follow Việt",
+          "price": 25,
+          "note": "Tốc độ 10-20k/ngày"
+        },
+        {
+          "name": "SV2 • FB Follow ngoại",
+          "price": 15.8,
+          "note": "Tốc độ 10k/ngày • tụt nhanh"
+        },
+        {
+          "name": "SV7 • FB Follow ngoại",
+          "price": 15.9,
+          "note": "Tốc độ 10-20k/ngày"
+        },
+        {
+          "name": "SV8 • FB Follow ngoại",
+          "price": 25.6,
+          "note": "Tốc độ 10-20k/ngày • KBH"
+        }
+      ],
+      "minQuantity": 100,
+      "details": "Giá theo server, tương tự bảng TikTok. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "fb-unlock",
+      "category": "Facebook",
+      "name": "Hỗ trợ mở khóa Facebook 282",
+      "price": "300.000đ – 500.000đ",
+      "description": "Tiếp nhận yêu cầu và hướng dẫn kháng nghị; không đảm bảo nền tảng phê duyệt.",
+      "status": "active",
+      "tags": [
+        "Facebook",
+        "Hỗ trợ"
+      ],
+      "image": "/assets/logo-facebook.svg",
+      "stock": 99,
+      "sold": 0,
+      "details": "Tiếp nhận yêu cầu và hướng dẫn kháng nghị; không đảm bảo nền tảng phê duyệt. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "fb-disabled",
+      "category": "Facebook",
+      "name": "Hỗ trợ tài khoản vô hiệu hóa",
+      "price": "1.200.000đ – 2.100.000đ",
+      "description": "Kiểm tra thông tin và hướng dẫn quy trình kháng nghị.",
+      "status": "active",
+      "tags": [
+        "Facebook",
+        "Tài khoản"
+      ],
+      "image": "/assets/logo-facebook.svg",
+      "stock": 99,
+      "sold": 0,
+      "details": "Kiểm tra thông tin và hướng dẫn quy trình kháng nghị. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "tele-member",
+      "category": "Telegram",
+      "name": "Buff thành viên Telegram",
+      "price": "50đ / 1",
+      "description": "Buff thành viên Telegram. Đơn giá 50đ / 1 thành viên; tổng tiền = đơn giá × số lượng. Nhập link nhóm/kênh và ghi chú để Admin xử lý.",
+      "status": "active",
+      "tags": [
+        "Telegram",
+        "Member"
+      ],
+      "image": "/assets/logo-telegram.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "Member Telegram",
+          "price": 50,
+          "note": "50đ / 1 thành viên"
+        }
+      ],
+      "minQuantity": 1,
+      "details": "Buff thành viên Telegram. Đơn giá 50đ / 1 thành viên; tổng tiền = đơn giá × số lượng. Nhập link nhóm/kênh và ghi chú để Admin xử lý. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "tele-online",
+      "category": "Telegram",
+      "name": "Thành viên online nhóm Telegram",
+      "price": "100đ / 1",
+      "description": "Tăng thành viên online nhóm Telegram. Đơn giá 100đ / 1; tổng tiền = 100đ × số lượng. Nhập link nhóm và ghi chú chi tiết.",
+      "status": "active",
+      "tags": [
+        "Telegram",
+        "Online",
+        "Group"
+      ],
+      "image": "/assets/logo-telegram.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "Online Member Telegram",
+          "price": 100,
+          "note": "100đ / 1 thành viên online"
+        }
+      ],
+      "minQuantity": 1,
+      "details": "Tăng thành viên online nhóm Telegram. Đơn giá 100đ / 1; tổng tiền = 100đ × số lượng. Nhập link nhóm và ghi chú chi tiết. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "tele-view",
+      "category": "Telegram",
+      "name": "View bài viết Telegram",
+      "price": "400đ / 1",
+      "description": "Tăng view bài viết Telegram. Đơn giá 400đ / 1 view; tổng tiền = đơn giá × số lượng. Nhập link bài viết và ghi chú yêu cầu.",
+      "status": "active",
+      "tags": [
+        "Telegram",
+        "View"
+      ],
+      "image": "/assets/logo-telegram.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "View Telegram",
+          "price": 400,
+          "note": "400đ / 1 view"
+        }
+      ],
+      "minQuantity": 1,
+      "details": "Tăng view bài viết Telegram. Đơn giá 400đ / 1 view; tổng tiền = đơn giá × số lượng. Nhập link bài viết và ghi chú yêu cầu. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "tele-react",
+      "category": "Telegram",
+      "name": "Tăng cảm xúc bài viết Telegram",
+      "price": "500đ / 1",
+      "description": "Tăng cảm xúc bài viết Telegram. Đơn giá 500đ / 1 cảm xúc; tổng tiền = đơn giá × số lượng. Nhập link bài viết và ghi chú loại cảm xúc.",
+      "status": "active",
+      "tags": [
+        "Telegram",
+        "Reaction"
+      ],
+      "image": "/assets/logo-telegram.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "Reaction Telegram",
+          "price": 500,
+          "note": "500đ / 1 cảm xúc"
+        }
+      ],
+      "minQuantity": 1,
+      "details": "Tăng cảm xúc bài viết Telegram. Đơn giá 500đ / 1 cảm xúc; tổng tiền = đơn giá × số lượng. Nhập link bài viết và ghi chú loại cảm xúc. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "zalo-unlock",
+      "category": "Zalo",
+      "name": "Hỗ trợ mở khóa tài khoản Zalo",
+      "price": "450.000đ",
+      "description": "Tiếp nhận thông tin và hướng dẫn xử lý tài khoản Zalo bị khóa.",
+      "status": "active",
+      "tags": [
+        "Zalo",
+        "Hỗ trợ"
+      ],
+      "image": "/assets/logo-zalo.svg",
+      "stock": 99,
+      "sold": 0,
+      "details": "Tiếp nhận thông tin và hướng dẫn xử lý tài khoản Zalo bị khóa. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "zalo-like",
+      "category": "Zalo",
+      "name": "Like Zalo",
+      "price": "10.000đ / 1k",
+      "description": "Gói 1k like: 10.000đ.",
+      "status": "active",
+      "tags": [
+        "Zalo",
+        "Like"
+      ],
+      "image": "/assets/logo-zalo.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "1k Like Zalo",
+          "price": 10000,
+          "note": "10.000đ / 1k"
+        }
+      ],
+      "details": "Gói 1k like: 10.000đ. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "pc-fix-1",
+      "category": "Tối Ưu PC",
+      "name": "Fix Lag Gói 1",
+      "price": "80.000đ",
+      "description": "Tối ưu hệ thống theo tình trạng máy.",
+      "status": "active",
+      "tags": [
+        "PC",
+        "Fix Lag"
+      ],
+      "image": "/assets/optimize-pc.png",
+      "stock": 99,
+      "sold": 0,
+      "details": "Tối ưu hệ thống theo tình trạng máy. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "pc-fix-2",
+      "category": "Tối Ưu PC",
+      "name": "Fix Lag Gói 2",
+      "price": "150.000đ",
+      "description": "Tối ưu nâng cao theo cấu hình.",
+      "status": "active",
+      "tags": [
+        "PC",
+        "Fix Lag"
+      ],
+      "image": "/assets/optimize-pc.png",
+      "stock": 99,
+      "sold": 0,
+      "details": "Tối ưu nâng cao theo cấu hình. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "pc-opt-v1",
+      "category": "Tối Ưu PC",
+      "name": "Tối Ưu PC V1",
+      "price": "100.000đ",
+      "description": "Tối ưu Windows và hiệu năng.",
+      "status": "active",
+      "tags": [
+        "PC",
+        "Optimize"
+      ],
+      "image": "/assets/optimize-pc.png",
+      "stock": 99,
+      "sold": 0,
+      "details": "Tối ưu Windows và hiệu năng. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "pc-opt-v2",
+      "category": "Tối Ưu PC",
+      "name": "Tối Ưu PC V2",
+      "price": "150.000đ",
+      "description": "Tối ưu nâng cao.",
+      "status": "active",
+      "tags": [
+        "PC",
+        "Optimize"
+      ],
+      "image": "/assets/optimize-pc.png",
+      "stock": 99,
+      "sold": 0,
+      "details": "Tối ưu nâng cao. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "pc-opt-v3",
+      "category": "Tối Ưu PC",
+      "name": "Tối Ưu PC V3",
+      "price": "200.000đ",
+      "description": "Tối ưu chuyên sâu.",
+      "status": "active",
+      "tags": [
+        "PC",
+        "Optimize"
+      ],
+      "image": "/assets/optimize-pc.png",
+      "stock": 99,
+      "sold": 0,
+      "details": "Tối ưu chuyên sâu. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "reg-v1",
+      "category": "Regedit",
+      "name": "Regmouse V1",
+      "price": "100.000đ",
+      "description": "Preset chuột cho Windows.",
+      "status": "active",
+      "tags": [
+        "Regedit",
+        "Mouse"
+      ],
+      "image": "/assets/regmouse-pro.png",
+      "stock": 99,
+      "sold": 0,
+      "details": "Preset chuột cho Windows. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "reg-v2",
+      "category": "Regedit",
+      "name": "Regmouse V2",
+      "price": "300.000đ",
+      "description": "Preset chuột nâng cao.",
+      "status": "active",
+      "tags": [
+        "Regedit",
+        "Mouse"
+      ],
+      "image": "/assets/regmouse-pro.png",
+      "stock": 99,
+      "sold": 0,
+      "details": "Preset chuột nâng cao. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "pc-bypass-ff",
+      "category": "PC Game",
+      "name": "Bypass FF PC",
+      "price": "20.000đ – 1.200.000đ",
+      "description": "Bypass FF PC theo thời hạn, tập trung giao diện dễ dùng và quy trình nhận key sau thanh toán.",
+      "packages": [
+        {
+          "name": "KEY 1 NGÀY",
+          "price": 20000,
+          "note": "1 ngày"
+        },
+        {
+          "name": "KEY 3 NGÀY",
+          "price": 60000,
+          "note": "3 ngày"
+        },
+        {
+          "name": "KEY 1 TUẦN",
+          "price": 150000,
+          "note": "7 ngày"
+        },
+        {
+          "name": "KEY 14 NGÀY",
+          "price": 199000,
+          "note": "14 ngày"
+        },
+        {
+          "name": "KEY 1 THÁNG",
+          "price": 350000,
+          "note": "30 ngày"
+        },
+        {
+          "name": "KEY VĨNH VIỄN",
+          "price": 1200000,
+          "note": "Không giới hạn thời gian"
+        }
+      ],
+      "stock": 99,
+      "sold": 0,
+      "status": "active",
+      "minQuantity": 1,
+      "tags": [
+        "FF",
+        "PC"
+      ],
+      "image": "/assets/bypass-pc.png",
+      "details": "Chọn thời hạn → nhập thông tin liên hệ → ghi chú yêu cầu → thanh toán bằng số dư → Admin xử lý/gửi key. Không nhập mật khẩu nếu không được yêu cầu."
+    },
+    {
+      "id": "pc-migu",
+      "category": "PC Game",
+      "name": "Migu",
+      "price": "20.000đ – 1.200.000đ",
+      "description": "Migu PC theo thời hạn, giao diện mua key rõ ràng và có khu vực nhập key/ghi chú để đối soát.",
+      "packages": [
+        {
+          "name": "KEY 1 NGÀY",
+          "price": 20000,
+          "note": "1 ngày"
+        },
+        {
+          "name": "KEY 3 NGÀY",
+          "price": 60000,
+          "note": "3 ngày"
+        },
+        {
+          "name": "KEY 1 TUẦN",
+          "price": 150000,
+          "note": "7 ngày"
+        },
+        {
+          "name": "KEY 14 NGÀY",
+          "price": 199000,
+          "note": "14 ngày"
+        },
+        {
+          "name": "KEY 1 THÁNG",
+          "price": 350000,
+          "note": "30 ngày"
+        },
+        {
+          "name": "KEY VĨNH VIỄN",
+          "price": 1200000,
+          "note": "Không giới hạn thời gian"
+        }
+      ],
+      "stock": 99,
+      "sold": 0,
+      "status": "active",
+      "minQuantity": 1,
+      "tags": [
+        "FF",
+        "PC"
+      ],
+      "image": "/assets/bypass-pc.png",
+      "details": "Chọn gói → nhập liên hệ → nếu đã có key thì nhập vào ô Mã key → thanh toán → theo dõi đơn và chat Admin."
+    },
+    {
+      "id": "pc-aim-co",
+      "category": "PC Game",
+      "name": "Aim Cổ",
+      "price": "20.000đ – 1.200.000đ",
+      "description": "Aim Cổ PC với hình minh họa riêng, các gói key theo thời hạn và khu vực nhận key.",
+      "packages": [
+        {
+          "name": "KEY 1 NGÀY",
+          "price": 20000,
+          "note": "1 ngày"
+        },
+        {
+          "name": "KEY 3 NGÀY",
+          "price": 60000,
+          "note": "3 ngày"
+        },
+        {
+          "name": "KEY 1 TUẦN",
+          "price": 150000,
+          "note": "7 ngày"
+        },
+        {
+          "name": "KEY 14 NGÀY",
+          "price": 199000,
+          "note": "14 ngày"
+        },
+        {
+          "name": "KEY 1 THÁNG",
+          "price": 350000,
+          "note": "30 ngày"
+        },
+        {
+          "name": "KEY VĨNH VIỄN",
+          "price": 1200000,
+          "note": "Không giới hạn thời gian"
+        }
+      ],
+      "stock": 99,
+      "sold": 0,
+      "status": "active",
+      "minQuantity": 1,
+      "tags": [
+        "FF",
+        "PC"
+      ],
+      "downloadUrl": "https://www.mediafire.com/file/woyyprlmtuz253j/AIMLOCK_SENNSI.settings/file",
+      "image": "/assets/aim-co-pc.png",
+      "details": "Chọn gói → nhập liên hệ → nhập Mã key nếu đã có → ghi chú → thanh toán. Link/file chỉ hiển thị khi đơn đã được duyệt hoặc dịch vụ có file tự động."
+    },
+    {
+      "id": "pc-adr",
+      "category": "PC Game",
+      "name": "File ADR Bám Đầu",
+      "price": "20.000đ – 1.200.000đ",
+      "description": "File ADR bám đầu, tâm dễ kéo và ghim chặt vùng đầu; sau thanh toán có link tải.",
+      "packages": [
+        {
+          "name": "KEY 1 NGÀY",
+          "price": 20000,
+          "note": "1 ngày"
+        },
+        {
+          "name": "KEY 3 NGÀY",
+          "price": 60000,
+          "note": "3 ngày"
+        },
+        {
+          "name": "KEY 1 TUẦN",
+          "price": 150000,
+          "note": "7 ngày"
+        },
+        {
+          "name": "KEY 14 NGÀY",
+          "price": 199000,
+          "note": "14 ngày"
+        },
+        {
+          "name": "KEY 1 THÁNG",
+          "price": 350000,
+          "note": "30 ngày"
+        },
+        {
+          "name": "KEY VĨNH VIỄN",
+          "price": 1200000,
+          "note": "Không giới hạn thời gian"
+        }
+      ],
+      "stock": 99,
+      "sold": 0,
+      "status": "active",
+      "minQuantity": 1,
+      "tags": [
+        "FF",
+        "PC"
+      ],
+      "downloadUrl": "https://www.mediafire.com/file/woyyprlmtuz253j/AIMLOCK_SENNSI.settings/file",
+      "image": "/assets/aim-adr.png",
+      "details": "File ADR bám đầu, tâm dễ kéo và ghim chặt vùng đầu; sau thanh toán có link tải. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "pc-fiza-aim",
+      "category": "PC Game",
+      "name": "Fiza Aim • 1 OB",
+      "price": "100.000đ",
+      "description": "Fiza Aim cho PC với giao diện giới thiệu riêng và gói 1 OB.",
+      "packages": [
+        {
+          "name": "FIZA AIM • 1 OB",
+          "price": 100000,
+          "note": "1 OB"
+        }
+      ],
+      "stock": 99,
+      "sold": 0,
+      "status": "active",
+      "minQuantity": 1,
+      "tags": [
+        "FF",
+        "PC"
+      ],
+      "image": "/assets/fiza-aim.png",
+      "details": "Chọn gói Fiza Aim → nhập liên hệ → ghi chú → thanh toán → theo dõi đơn để nhận hướng dẫn/key nếu có."
+    },
+    {
+      "id": "pc-telegram",
+      "category": "PC Telegram",
+      "name": "Dịch vụ Telegram trên PC",
+      "price": "100.000đ",
+      "description": "Hỗ trợ cài đặt và cấu hình Telegram trên PC.",
+      "packages": [
+        {
+          "name": "CƠ BẢN",
+          "price": 100000,
+          "note": "Hỗ trợ cài đặt"
+        }
+      ],
+      "stock": 99,
+      "sold": 0,
+      "status": "active",
+      "minQuantity": 1,
+      "tags": [
+        "PC",
+        "Telegram"
+      ],
+      "image": "/assets/logo-telegram.svg",
+      "details": "Hỗ trợ cài đặt và cấu hình Telegram trên PC. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "fb-report",
+      "category": "Facebook",
+      "name": "Dame / Report Facebook",
+      "price": "600.000đ+",
+      "description": "Dưới 10k follow: 600.000đ. Trên 10k follow: liên hệ Admin để báo giá.",
+      "status": "active",
+      "tags": [
+        "Facebook",
+        "Report"
+      ],
+      "image": "/assets/logo-facebook.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "Dưới 10k follow",
+          "price": 600000,
+          "note": "600.000đ"
+        },
+        {
+          "name": "Trên 10k follow",
+          "price": 600000,
+          "note": "Liên hệ Admin để báo giá"
+        }
+      ],
+      "details": "Dưới 10k follow: 600.000đ. Trên 10k follow: liên hệ Admin để báo giá. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "fb-stuck-message-verify",
+      "category": "Facebook",
+      "name": "Xác minh tin nhắn treo",
+      "price": "Liên hệ",
+      "description": "Tiếp nhận yêu cầu xác minh/kiểm tra tình trạng tin nhắn treo theo thông tin khách cung cấp.",
+      "status": "active",
+      "tags": [
+        "Facebook",
+        "Hỗ trợ"
+      ],
+      "image": "/assets/facebook-stuck-new.png",
+      "stock": 99,
+      "sold": 0,
+      "details": "Tiếp nhận yêu cầu xác minh/kiểm tra tình trạng tin nhắn treo theo thông tin khách cung cấp. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "pc-aim-tele-panel",
+      "category": "PC Game",
+      "name": "Panel Aim Bot + Tele Key",
+      "price": "15.000đ – 345.000đ",
+      "description": "Panel Aim Bot + Tele Key, có gói theo ngày/tuần/tháng/OB/vĩnh viễn và hình panel riêng.",
+      "status": "active",
+      "tags": [
+        "PC Game",
+        "Panel",
+        "Key"
+      ],
+      "image": "/assets/aim-tele-panel.png",
+      "stock": 99,
+      "sold": 0,
+      "minQuantity": 1,
+      "packages": [
+        {
+          "name": "1 NGÀY",
+          "price": 15000,
+          "note": "1 ngày"
+        },
+        {
+          "name": "1 TUẦN",
+          "price": 85000,
+          "note": "7 ngày"
+        },
+        {
+          "name": "1 THÁNG",
+          "price": 200000,
+          "note": "30 ngày"
+        },
+        {
+          "name": "1 OB",
+          "price": 250000,
+          "note": "Gói OB"
+        },
+        {
+          "name": "VĨNH VIỄN",
+          "price": 345000,
+          "note": "Không giới hạn thời gian"
+        }
+      ],
+      "details": "Chọn thời hạn → nhập liên hệ → nhập key nếu đã có hoặc ghi chú yêu cầu → thanh toán → Admin đối soát và xử lý.",
+      "gallery": [
+        "/assets/aim-tele-panel.png",
+        "/assets/admin-tele-panel.png",
+        "/assets/nunez-fps-ref.png",
+        "/assets/downloads-reference.png"
+      ]
+    },
+    {
+      "id": "sh-follow",
+      "category": "Shopee",
+      "name": "Buff Follow Shopee",
+      "price": "20.8đ / 1",
+      "description": "Dịch vụ follow Shopee. Giá tham chiếu theo mức TikTok.",
+      "status": "active",
+      "tags": [
+        "Shopee",
+        "Follow"
+      ],
+      "image": "/assets/logo-shopee.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "Follow Shopee",
+          "price": 20.8,
+          "note": "20.8đ / 1"
+        }
+      ],
+      "minQuantity": 100,
+      "details": "Dịch vụ follow Shopee. Giá tham chiếu theo mức TikTok. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "sh-view",
+      "category": "Shopee",
+      "name": "Buff View Shopee",
+      "price": "20.8đ / 1",
+      "description": "Dịch vụ view Shopee. Giá tham chiếu theo mức TikTok.",
+      "status": "active",
+      "tags": [
+        "Shopee",
+        "View"
+      ],
+      "image": "/assets/logo-shopee.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "View Shopee",
+          "price": 20.8,
+          "note": "20.8đ / 1"
+        }
+      ],
+      "minQuantity": 100,
+      "details": "Dịch vụ view Shopee. Giá tham chiếu theo mức TikTok. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "lz-follow",
+      "category": "Lazada",
+      "name": "Buff Follow Lazada",
+      "price": "20.8đ / 1",
+      "description": "Dịch vụ follow Lazada. Giá tham chiếu theo mức TikTok.",
+      "status": "active",
+      "tags": [
+        "Lazada",
+        "Follow"
+      ],
+      "image": "/assets/logo-lazada.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "Follow Lazada",
+          "price": 20.8,
+          "note": "20.8đ / 1"
+        }
+      ],
+      "minQuantity": 100,
+      "details": "Dịch vụ follow Lazada. Giá tham chiếu theo mức TikTok. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "lz-view",
+      "category": "Lazada",
+      "name": "Buff View Lazada",
+      "price": "20.8đ / 1",
+      "description": "Dịch vụ view Lazada. Giá tham chiếu theo mức TikTok.",
+      "status": "active",
+      "tags": [
+        "Lazada",
+        "View"
+      ],
+      "image": "/assets/logo-lazada.svg",
+      "stock": 99,
+      "sold": 0,
+      "packages": [
+        {
+          "name": "View Lazada",
+          "price": 20.8,
+          "note": "20.8đ / 1"
+        }
+      ],
+      "minQuantity": 100,
+      "details": "Dịch vụ view Lazada. Giá tham chiếu theo mức TikTok. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "yt-view",
+      "category": "YouTube",
+      "name": "View YouTube",
+      "price": "35,8đ / 1",
+      "description": "Giá cao hơn TikTok 15đ / 1 theo yêu cầu.",
+      "status": "active",
+      "tags": [
+        "YouTube",
+        "View"
+      ],
+      "image": "/assets/logo-youtube.svg",
+      "stock": 99,
+      "sold": 0,
+      "minQuantity": 100,
+      "packages": [
+        {
+          "name": "View YouTube",
+          "price": 35.8,
+          "note": "35,8đ / 1"
+        }
+      ],
+      "details": "Giá cao hơn TikTok 15đ / 1 theo yêu cầu. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "yt-comment",
+      "category": "YouTube",
+      "name": "Comment YouTube",
+      "price": "35,8đ / 1",
+      "description": "Giá cao hơn TikTok 15đ / 1 theo yêu cầu.",
+      "status": "active",
+      "tags": [
+        "YouTube",
+        "Comment"
+      ],
+      "image": "/assets/logo-youtube.svg",
+      "stock": 99,
+      "sold": 0,
+      "minQuantity": 100,
+      "packages": [
+        {
+          "name": "Comment YouTube",
+          "price": 35.8,
+          "note": "35,8đ / 1"
+        }
+      ],
+      "details": "Giá cao hơn TikTok 15đ / 1 theo yêu cầu. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "yt-subscribe",
+      "category": "YouTube",
+      "name": "Lượt đăng ký YouTube",
+      "price": "35,8đ / 1",
+      "description": "Giá cao hơn TikTok 15đ / 1 theo yêu cầu.",
+      "status": "active",
+      "tags": [
+        "YouTube",
+        "Lượt đăng ký"
+      ],
+      "image": "/assets/logo-youtube.svg",
+      "stock": 99,
+      "sold": 0,
+      "minQuantity": 100,
+      "packages": [
+        {
+          "name": "Lượt đăng ký YouTube",
+          "price": 35.8,
+          "note": "35,8đ / 1"
+        }
+      ],
+      "details": "Giá cao hơn TikTok 15đ / 1 theo yêu cầu. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "cloudflare-support",
+      "category": "Cloudflare",
+      "name": "Cloudflare • Bảo vệ code & website",
+      "price": "Liên hệ",
+      "description": "Dịch vụ Cloudflare hỗ trợ bảo vệ website/code, DNS, SSL và giảm truy cập bất thường theo nhu cầu. Liên hệ Admin để báo giá.",
+      "status": "active",
+      "tags": [
+        "Cloudflare",
+        "Bảo vệ code",
+        "Website"
+      ],
+      "image": "/assets/logo-cloudflare.svg",
+      "stock": 99,
+      "sold": 0,
+      "details": "Dịch vụ Cloudflare hỗ trợ bảo vệ website/code, DNS, SSL và giảm truy cập bất thường theo nhu cầu. Liên hệ Admin để báo giá. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "pc-panel-ex-inject",
+      "name": "Panel EX • Inject Nhanh",
+      "category": "PC Game",
+      "price": "200.000đ",
+      "description": "Panel EX • Inject Nhanh với hình panel riêng, ghim đầu nhóm PC Game để dễ tìm.",
+      "stock": 99,
+      "sold": 0,
+      "status": "active",
+      "pinned": true,
+      "tags": [
+        "GHIM ĐẦU",
+        "AIM NECK",
+        "INJECT NHANH"
+      ],
+      "packages": [
+        {
+          "name": "VĨNH VIỄN",
+          "price": 200000,
+          "note": "Panel EX • Inject nhanh • Gói vĩnh viễn"
+        }
+      ],
+      "image": "/assets/panel-ex-new.png",
+      "details": "Chọn gói vĩnh viễn → nhập liên hệ → ghi chú → thanh toán → Admin xử lý và gửi thông tin cần thiết.",
+      "gallery": [
+        "/assets/panel-ex-inject.png",
+        "/assets/admin-tele-panel.png",
+        "/assets/nunez-fps-ref.png",
+        "/assets/downloads-reference.png"
+      ]
+    },
+    {
+      "id": "ff-panel",
+      "category": "PC Game",
+      "name": "Panel FF",
+      "price": "15.000đ – 345.000đ",
+      "description": "Panel FF theo thời hạn. Có khu vực ghi chú đơn và công cụ tạo hình ảnh AI cho nội dung/panel.",
+      "status": "active",
+      "tags": [
+        "FF",
+        "Panel"
+      ],
+      "image": "/assets/logo-ff.svg",
+      "stock": 99,
+      "sold": 0,
+      "minQuantity": 1,
+      "packages": [
+        {
+          "name": "1 NGÀY",
+          "price": 15000,
+          "note": "1 ngày"
+        },
+        {
+          "name": "1 TUẦN",
+          "price": 85000,
+          "note": "7 ngày"
+        },
+        {
+          "name": "1 THÁNG",
+          "price": 200000,
+          "note": "30 ngày"
+        },
+        {
+          "name": "1 OB",
+          "price": 250000,
+          "note": "Gói OB"
+        },
+        {
+          "name": "VĨNH VIỄN",
+          "price": 345000,
+          "note": "Không giới hạn thời gian"
+        }
+      ],
+      "details": "Panel FF theo thời hạn. Có khu vực ghi chú đơn và công cụ tạo hình ảnh AI cho nội dung/panel. Chọn đúng gói, nhập link/ID, số lượng, thông tin liên hệ và ghi chú trước khi thanh toán. Admin tiếp nhận đơn theo thông tin khách cung cấp."
+    },
+    {
+      "id": "tt-view-sv1",
+      "category": "TikTok",
+      "name": "Buff View TikTok • SV1",
+      "price": "200đ / 1",
+      "description": "Buff view TikTok server 1. Nhập link video, số lượng và ghi chú; hệ thống tính tiền theo số lượng.",
+      "details": "Chọn server SV1 → dán link video → nhập số lượng → nhập liên hệ và ghi chú → thanh toán. Giá: 200đ / 1 view.",
+      "status": "active",
+      "tags": [
+        "TikTok",
+        "View",
+        "SV1"
+      ],
+      "image": "/assets/logo-tiktok.svg",
+      "stock": 999999,
+      "sold": 0,
+      "minQuantity": 1,
+      "packages": [
+        {
+          "name": "SV1 • View TikTok",
+          "price": 200,
+          "note": "200đ / 1 view"
+        }
+      ]
+    },
+    {
+      "id": "tt-favorite",
+      "category": "TikTok",
+      "name": "Buff Yêu thích TikTok",
+      "price": "100đ / 1",
+      "description": "Tăng lượt yêu thích TikTok theo số lượng. Nhập link video và ghi chú yêu cầu.",
+      "details": "Dán link video → nhập số lượng → nhập liên hệ → thanh toán. Giá: 100đ / 1 lượt yêu thích.",
+      "status": "active",
+      "tags": [
+        "TikTok",
+        "Yêu thích"
+      ],
+      "image": "/assets/logo-tiktok.svg",
+      "stock": 999999,
+      "sold": 0,
+      "minQuantity": 1,
+      "packages": [
+        {
+          "name": "Yêu thích TikTok",
+          "price": 100,
+          "note": "100đ / 1"
+        }
+      ]
+    },
+    {
+      "id": "zalo-share",
+      "category": "Zalo",
+      "name": "Chia sẻ bài viết Zalo",
+      "price": "500đ / 1",
+      "description": "Dịch vụ chia sẻ bài viết Zalo theo số lượng. Nhập link bài viết, số lượng và ghi chú.",
+      "details": "Dán link bài viết → nhập số lượng → nhập liên hệ → thanh toán. Giá: 500đ / 1 lượt chia sẻ.",
+      "status": "active",
+      "tags": [
+        "Zalo",
+        "Share"
+      ],
+      "image": "/assets/logo-zalo.svg",
+      "stock": 999999,
+      "sold": 0,
+      "minQuantity": 1,
+      "packages": [
+        {
+          "name": "Share Zalo",
+          "price": 500,
+          "note": "500đ / 1 lượt"
+        }
+      ]
+    },
+    {
+      "id": "fb-comment",
+      "category": "Facebook",
+      "name": "Buff Comment Facebook",
+      "price": "1,2đ / 1",
+      "description": "Buff comment Facebook theo số lượng. Nhập link bài viết và ghi chú nội dung/yêu cầu nếu cần.",
+      "details": "Dán link bài viết → nhập số lượng → nhập liên hệ → ghi chú → thanh toán. Giá: 1,2đ / 1 comment.",
+      "status": "active",
+      "tags": [
+        "Facebook",
+        "Comment"
+      ],
+      "image": "/assets/logo-facebook.svg",
+      "stock": 999999,
+      "sold": 0,
+      "minQuantity": 1,
+      "packages": [
+        {
+          "name": "Comment Facebook",
+          "price": 1.2,
+          "note": "1,2đ / 1 comment"
+        }
+      ]
+    },
+    {
+      "id": "fb-share",
+      "category": "Facebook",
+      "name": "Chia sẻ Facebook",
+      "price": "300đ / 1",
+      "description": "Dịch vụ chia sẻ bài viết Facebook theo số lượng.",
+      "details": "Dán link bài viết → nhập số lượng → nhập liên hệ → ghi chú → thanh toán. Giá: 300đ / 1 lượt chia sẻ.",
+      "status": "active",
+      "tags": [
+        "Facebook",
+        "Share"
+      ],
+      "image": "/assets/logo-facebook.svg",
+      "stock": 999999,
+      "sold": 0,
+      "minQuantity": 1,
+      "packages": [
+        {
+          "name": "Share Facebook",
+          "price": 300,
+          "note": "300đ / 1 lượt"
+        }
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "id": "msi",
+      "name": "MSI App Player",
+      "description": "Trang tải chính thức MSI App Player",
+      "url": "https://www.msi.com/Landing/appplayer",
+      "status": "active",
+      "image": "/assets/msi-app-player.png"
+    },
+    {
+      "id": "bluestacks",
+      "name": "BlueStacks",
+      "description": "Trang tải chính thức BlueStacks",
+      "url": "https://www.bluestacks.com/vi/index.html",
+      "status": "active",
+      "image": "/assets/bluestacks.png"
+    },
+    {
+      "id": "bufffps",
+      "name": "Buff FPS Crack",
+      "description": "Link MediaFire do quản trị viên cung cấp.",
+      "url": "https://www.mediafire.com/file/3dgrkljnu4b3ppm/BuffFpsCrack.zip/file",
+      "status": "active",
+      "image": "/assets/nunezfps.png"
+    },
+    {
+      "id": "fakelag",
+      "name": "FakeLag",
+      "description": "Link MediaFire do quản trị viên cung cấp.",
+      "url": "https://www.mediafire.com/file/a2qbs56bbzd697c/fakelag.rar/file",
+      "status": "active",
+      "image": "/assets/nunezfps.png"
+    },
+    {
+      "id": "ff-v7a",
+      "name": "FF V7A",
+      "description": "Free Fire V7A XAPK.",
+      "url": "https://www.mediafire.com/file/f9go2qpvrfqv57h/Free.Fire.V7A.new.xapk/file",
+      "image": "/assets/ff.svg",
+      "status": "active"
+    }
+  ],
+  "articles": [
+    {
+      "id": "welcome",
+      "title": "Chào mừng đến CSANGSTORE",
+      "body": "Mỗi lần vào web, bạn sẽ thấy thông báo mới, bài viết nổi bật và các gói dịch vụ đang hoạt động. Hãy kiểm tra chính sách bảo hành trước khi đặt hàng.",
+      "status": "active"
+    },
+    {
+      "id": "warranty",
+      "title": "Chính sách bảo hành & điều khoản sử dụng",
+      "body": "CSANGSTORE cam kết hỗ trợ kiểm tra và fix lại các gói tối ưu nếu lần đầu chưa đạt. Nếu sau bảo hành vẫn không thành công, shop áp dụng hoàn tiền theo điều kiện đã công bố. Regedit được hỗ trợ căn chỉnh lại nếu không có tác dụng; trường hợp sau bảo hành vẫn không có tác dụng sẽ hoàn tiền theo chính sách. Khách hàng phải tuân thủ đúng hướng dẫn; tự ý thao tác sai gây khóa tài khoản thì khách tự chịu trách nhiệm. Xem thêm các gói dịch vụ khác tại website chính thức của CSANGSTORE.",
+      "status": "active"
+    },
+    {
+      "id": "ff-apk",
+      "title": "FF APK OB54 — File tải",
+      "body": "File APK/OB54 do shop đăng. Chỉ tải từ liên kết được Admin cập nhật và kiểm tra nguồn file trước khi cài.",
+      "status": "active",
+      "downloadUrl": "https://www.mediafire.com/file/ulfx16rh7ve66az/NEW_APK_OB54.rar/file",
+      "downloadLabel": "⬇ TẢI APK"
+    }
+  ],
+  "visits": [],
+  "topupRequests": [
+    {
+      "id": "8d128bae-a237-497f-b26e-b7653726c784",
+      "username": "testfix",
+      "method": "card",
+      "amount": 20000,
+      "provider": "Viettel",
+      "serial": "1234",
+      "code": "",
+      "reference": "BILL1",
+      "status": "pending",
+      "createdAt": "2026-08-19T14:28:39.712Z"
+    },
+    {
+      "id": "36637f19-6c7f-4e51-b117-bd1e7a201f53",
+      "username": "testfix",
+      "method": "bank_qr",
+      "amount": 10000,
+      "provider": "",
+      "serial": "",
+      "code": "",
+      "reference": "ABC123",
+      "status": "pending",
+      "createdAt": "2026-08-19T14:28:39.704Z"
+    }
+  ],
+  "reviews": []
+}

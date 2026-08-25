@@ -1,0 +1,12 @@
+{
+  "name": "csangstore",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CSANGSTORE - Vietnamese service storefront and admin dashboard",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSANGSTORE VN — Dịch vụ & sản phẩm</title>
+<meta name="description" content="CSANGSTORE VN — dịch vụ mạng xã hội, tối ưu PC, tài nguyên và hỗ trợ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=20260822-7">
+</head>
+<body>
+<div id="toast"></div>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<header class="topbar">
+  <button class="icon-btn" id="menuBtn">☰</button>
+  <div class="brand"><div class="brand-mark">CS</div><div><b>CSANGSTORE</b><small>CSANGSTORE VN • dịch vụ & sản phẩm</small></div></div>
+  <div class="search"><span>⌕</span><input id="search" placeholder="Tìm dịch vụ, sản phẩm..." autocomplete="off"><kbd>Ctrl K</kbd></div>
+  <div class="balance-chip" id="balanceChip"><span>●</span> Số dư: <b id="balanceValue">0đ</b></div><div class="top-auth" id="topAuth"><button class="top-auth-btn" type="button" onclick="openLogin()">Đăng nhập</button><button class="top-auth-btn primary" type="button" onclick="openRegister()">Đăng ký</button></div><div class="top-actions">
+    <button class="icon-btn" id="musicBtn" title="Nhạc nền">♫</button>
+    <button class="icon-btn" id="themeBtn" title="Đổi màu">◐</button>
+    <button class="icon-btn" id="noticeBtn" title="Thông báo">🔔</button>
+    <div class="lang-wrap"><button class="lang-btn" id="langBtn">VN Tiếng Việt⌄</button><div class="lang-menu" id="langMenu"></div></div>
+    <button class="avatar" id="accountBtn">CS</button>
+  </div>
+</header>
+
+<aside class="sidebar" id="sidebar">
+  <div class="side-brand"><span>CS</span><div><b>CSANGSTORE VN</b><small>STORE • SERVICE • SUPPORT</small></div></div>
+  <div class="nav-section">QUẢN LÝ CHUNG</div>
+  <button class="nav-item active" data-page="home">⌂ <span>Trang chủ</span></button>
+  <button class="nav-item" data-page="services">◈ <span>Dịch vụ</span><i>›</i></button>
+  <button class="nav-item" data-page="articles">▣ <span>Bài viết & hướng dẫn</span></button>
+  <button class="nav-item" data-page="contact">☏ <span>Liên hệ CSKH</span></button>
+  <div class="nav-section">TÀI KHOẢN</div>
+  <button class="nav-item" data-page="account">◉ <span>Tài khoản & bảo mật</span></button>
+  <button class="nav-item" data-page="topup">＋ <span>Nạp tiền & lịch sử</span></button>
+  <button class="nav-item" data-page="orders">◷ <span>Đơn hàng</span></button>
+  <div class="nav-section">DỊCH VỤ MXH</div>
+  <button class="nav-item" data-cat="Facebook"><img src="/assets/logo-facebook.svg" alt=""><span>Facebook</span><i>›</i></button>
+  <button class="nav-item" data-cat="TikTok"><img src="/assets/logo-tiktok.svg" alt=""><span>TikTok</span><i>›</i></button>
+  <button class="nav-item" data-cat="Zalo"><img src="/assets/logo-zalo.svg" alt=""><span>Zalo</span><i>›</i></button>
+  <button class="nav-item" data-cat="Telegram"><img src="/assets/logo-telegram.svg" alt=""><span>Telegram</span><i>›</i></button>
+  <button class="nav-item" data-cat="Instagram"><img src="/assets/logo-instagram.svg" alt=""><span>Instagram</span><i>›</i></button>
+  <button class="nav-item" data-cat="Tối Ưu PC"><img class="nav-thumb" src="/assets/optimize-pc.png" alt=""><span>Tối Ưu PC</span><i>›</i></button>
+  <button class="nav-item" data-cat="Regedit"><img class="nav-thumb" src="/assets/regmouse-pro.png" alt=""><span>Regedit / Regmouse</span><i>›</i></button>
+  <button class="nav-item" data-cat="PC Game"><img src="/assets/logo-ff.svg" alt=""><span>Panel FF / PC Game</span><i>›</i></button>
+  <button class="nav-item" data-cat="Shopee"><img src="/assets/logo-shopee.svg" alt=""><span>Shopee</span><i>›</i></button>
+  <button class="nav-item" data-cat="Lazada"><img src="/assets/logo-lazada.svg" alt=""><span>Lazada</span><i>›</i></button>
+  <button class="nav-item" data-cat="YouTube"><img src="/assets/logo-youtube.svg" alt=""><span>YouTube</span><i>›</i></button>
+  <button class="nav-item" data-cat="Cloudflare"><img src="/assets/logo-cloudflare.svg" alt=""><span>Cloudflare</span><i>›</i></button>
+  <div class="nav-section">TÀI NGUYÊN</div>
+  <button class="nav-item" data-page="downloads">⇩ <span>Tải xuống</span></button>
+  <button class="nav-item" data-page="warranty">✓ <span>Bảo hành</span></button>
+  <div class="nav-section">HỆ THỐNG</div>
+  <button class="nav-item admin-link" id="adminFrontBtn" type="button">⚙ <span>Đăng nhập Admin</span><i>›</i></button>
+  <div class="side-contact"><b>CSKH</b><span>@csangmedia</span><span>0987030092</span><button class="btn tiny" onclick="go('contact')">Liên hệ ngay</button></div>
+</aside>
+
+<main class="main">
+  <section id="page-home" class="page active"></section>
+  <section id="page-services" class="page"></section>
+  <section id="page-articles" class="page"></section>
+  <section id="page-contact" class="page"></section>
+  <section id="page-account" class="page"></section>
+  <section id="page-topup" class="page"></section>
+  <section id="page-orders" class="page"></section>
+  <section id="page-downloads" class="page"></section>
+  <section id="page-warranty" class="page"></section>
+</main>
+
+<audio id="bgMusic" loop preload="metadata"><source src="/assets/csang-new-music.mp3" type="audio/mpeg"></audio>
+<div class="modal" id="modal"></div>
+<script src="/app.js?v=20260822-8"></script>
+</body></html>
